@@ -14,7 +14,7 @@
 `cd ngx_brotli && git submodule update --init --recursive && cd ../lnmp1.8`
 
 ### 1.4. 修改conf
-修改_lnmp1.8_目录下的_lnmp.conf_
+修改_lnmp1.8_目录下的 _lnmp.conf_
 
 `Nginx_Modules_Options=''`修改为以下内容
 
