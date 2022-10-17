@@ -2,7 +2,7 @@
 
 ### 1. 下载lnmp
 
-`wget http://soft.vpser.net/lnmp/lnmp1.9.tar.gz -cO lnmp1.8.tar.gz && tar zxf lnmp1.9.tar.gz && cd lnmp1.8`
+`wget http://soft.vpser.net/lnmp/lnmp1.9.tar.gz -cO lnmp1.9.tar.gz && tar zxf lnmp1.9.tar.gz && cd lnmp1.9`
 
 ### 1.2. 安装些组件
 
@@ -11,7 +11,7 @@
 ### 1.3. 下载`ngx_brotli` model 及安装
 `cd ../ && git clone https://github.com/google/ngx_brotli.git`
 
-`cd ngx_brotli && git submodule update --init --recursive && cd ../lnmp1.8`
+`cd ngx_brotli && git submodule update --init --recursive && cd ../lnmp1.9`
 
 ### 1.4. 修改conf
 修改_lnmp1.8_目录下的 _lnmp.conf_
