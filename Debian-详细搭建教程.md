@@ -2,7 +2,7 @@
 
 ### 1. 下载lnmp
 
-`wget http://soft.vpser.net/lnmp/lnmp1.8.tar.gz -cO lnmp1.8.tar.gz && tar zxf lnmp1.8.tar.gz && cd lnmp1.8`
+`wget http://soft.vpser.net/lnmp/lnmp1.9.tar.gz -cO lnmp1.8.tar.gz && tar zxf lnmp1.9.tar.gz && cd lnmp1.8`
 
 ### 1.2. 安装些组件
 
