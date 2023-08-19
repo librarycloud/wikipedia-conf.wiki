@@ -11,10 +11,10 @@
 ### 1.3. 下载`ngx_brotli` model 及安装
 `cd ../ && git clone https://github.com/google/ngx_brotli.git`
 
-`cd ngx_brotli && git submodule update --init --recursive && cd ../lnmp1.9`
+`cd ngx_brotli && git submodule update --init --recursive && cd ../lnmp2.0`
 
 ### 1.4. 修改conf
-修改_lnmp1.8_目录下的 _lnmp.conf_
+修改_lnmp2.0_目录下的 _lnmp.conf_
 
 `Nginx_Modules_Options=''`修改为以下内容
 
